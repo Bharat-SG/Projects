@@ -1,0 +1,7 @@
+ClientID,Gender,Age,YearlyIncome,CreditScore,DTI_Category,LoanRiskScore
+1,Male,45,45715.9,720,Moderate-Risk,Low
+2,Female,46,307018,680,High Risk,High
+3,Female,35,39000,650,Risky Border,Moderate
+4,Male,38,120000,800,Low Risk,Low
+5,Male,60,58000,710,Risky Border,Moderate
+6,Female,50,45000,500,High Risk,High
